@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/tide-times-tide-tables-mcp",
   "title": "Tide Times and Tide Tables MCP",
   "description": "Tide times and tide tables from NOAA: high and low tides for US coasts, tide now, low tide windows.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/tide-times-tide-tables-mcp",
     "source": "github"
@@ -13,5 +13,6 @@
       "type": "streamable-http",
       "url": "https://tide-times-tide-tables-mcp.lipmichal.workers.dev/mcp"
     }
-  ]
+  ],
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/tide-times-tide-tables-mcp/"
 }
